@@ -1,0 +1,1622 @@
+[
+  {
+    "task": "full",
+    "budget_bits": 0,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 0,
+    "mode": "prefix",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 0,
+    "mode": "task_aware",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 0,
+    "mode": "stale",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 0,
+    "mode": "shuffled",
+    "transmitted_bits": 0,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 0,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 1,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 1,
+    "mode": "prefix",
+    "transmitted_bits": 1,
+    "correct": 2,
+    "total": 256,
+    "accuracy": 0.0078125,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 1,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 2,
+    "total": 256,
+    "accuracy": 0.0078125,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 1,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 1,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 1,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 2,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 2,
+    "mode": "prefix",
+    "transmitted_bits": 2,
+    "correct": 4,
+    "total": 256,
+    "accuracy": 0.015625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 2,
+    "mode": "task_aware",
+    "transmitted_bits": 2,
+    "correct": 4,
+    "total": 256,
+    "accuracy": 0.015625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 2,
+    "mode": "stale",
+    "transmitted_bits": 2,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 2,
+    "mode": "shuffled",
+    "transmitted_bits": 2,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 2,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 3,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 3,
+    "mode": "prefix",
+    "transmitted_bits": 3,
+    "correct": 8,
+    "total": 256,
+    "accuracy": 0.03125,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 3,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 8,
+    "total": 256,
+    "accuracy": 0.03125,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 3,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 3,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 3,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 4,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 4,
+    "mode": "prefix",
+    "transmitted_bits": 4,
+    "correct": 16,
+    "total": 256,
+    "accuracy": 0.0625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 4,
+    "mode": "task_aware",
+    "transmitted_bits": 4,
+    "correct": 16,
+    "total": 256,
+    "accuracy": 0.0625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 4,
+    "mode": "stale",
+    "transmitted_bits": 4,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 4,
+    "mode": "shuffled",
+    "transmitted_bits": 4,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 4,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 5,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 5,
+    "mode": "prefix",
+    "transmitted_bits": 5,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 5,
+    "mode": "task_aware",
+    "transmitted_bits": 5,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 5,
+    "mode": "stale",
+    "transmitted_bits": 5,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 5,
+    "mode": "shuffled",
+    "transmitted_bits": 5,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 5,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 6,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 6,
+    "mode": "prefix",
+    "transmitted_bits": 6,
+    "correct": 64,
+    "total": 256,
+    "accuracy": 0.25,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 6,
+    "mode": "task_aware",
+    "transmitted_bits": 6,
+    "correct": 64,
+    "total": 256,
+    "accuracy": 0.25,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 6,
+    "mode": "stale",
+    "transmitted_bits": 6,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 6,
+    "mode": "shuffled",
+    "transmitted_bits": 6,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 6,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 7,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 7,
+    "mode": "prefix",
+    "transmitted_bits": 7,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 7,
+    "mode": "task_aware",
+    "transmitted_bits": 7,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 7,
+    "mode": "stale",
+    "transmitted_bits": 7,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 7,
+    "mode": "shuffled",
+    "transmitted_bits": 7,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 7,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "full",
+    "budget_bits": 8,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 1,
+    "total": 256,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 8,
+    "mode": "prefix",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 8,
+    "mode": "task_aware",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 8,
+    "mode": "stale",
+    "transmitted_bits": 8,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 8,
+    "mode": "shuffled",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 65536,
+    "accuracy": 0.00390625,
+    "feasible": true
+  },
+  {
+    "task": "full",
+    "budget_bits": 8,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 0,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 0,
+    "mode": "prefix",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 0,
+    "mode": "task_aware",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 0,
+    "mode": "stale",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 0,
+    "mode": "shuffled",
+    "transmitted_bits": 0,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 0,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 1,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 1,
+    "mode": "prefix",
+    "transmitted_bits": 1,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 1,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 64,
+    "total": 256,
+    "accuracy": 0.25,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 1,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 1,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 1,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 2,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 2,
+    "mode": "prefix",
+    "transmitted_bits": 2,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 2,
+    "mode": "task_aware",
+    "transmitted_bits": 2,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 2,
+    "mode": "stale",
+    "transmitted_bits": 2,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 2,
+    "mode": "shuffled",
+    "transmitted_bits": 2,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 2,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 3,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 3,
+    "mode": "prefix",
+    "transmitted_bits": 3,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 3,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 3,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 3,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 3,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 4,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 4,
+    "mode": "prefix",
+    "transmitted_bits": 4,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 4,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 4,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 4,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 4,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 5,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 5,
+    "mode": "prefix",
+    "transmitted_bits": 5,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 5,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 5,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 5,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 5,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 6,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 6,
+    "mode": "prefix",
+    "transmitted_bits": 6,
+    "correct": 64,
+    "total": 256,
+    "accuracy": 0.25,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 6,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 6,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 6,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 6,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 7,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 7,
+    "mode": "prefix",
+    "transmitted_bits": 7,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 7,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 7,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 7,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 7,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "local",
+    "budget_bits": 8,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 32,
+    "total": 256,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 8,
+    "mode": "prefix",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 8,
+    "mode": "task_aware",
+    "transmitted_bits": 3,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 8,
+    "mode": "stale",
+    "transmitted_bits": 3,
+    "correct": 0,
+    "total": 256,
+    "accuracy": 0,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 8,
+    "mode": "shuffled",
+    "transmitted_bits": 3,
+    "correct": 8192,
+    "total": 65536,
+    "accuracy": 0.125,
+    "feasible": true
+  },
+  {
+    "task": "local",
+    "budget_bits": 8,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 0,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 0,
+    "mode": "prefix",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 0,
+    "mode": "task_aware",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 0,
+    "mode": "stale",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 0,
+    "mode": "shuffled",
+    "transmitted_bits": 0,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 0,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 1,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 1,
+    "mode": "prefix",
+    "transmitted_bits": 1,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 1,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 1,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 1,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 1,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 2,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 2,
+    "mode": "prefix",
+    "transmitted_bits": 2,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 2,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 2,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 2,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 2,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 3,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 3,
+    "mode": "prefix",
+    "transmitted_bits": 3,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 3,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 3,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 3,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 3,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 4,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 4,
+    "mode": "prefix",
+    "transmitted_bits": 4,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 4,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 4,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 4,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 4,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 5,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 5,
+    "mode": "prefix",
+    "transmitted_bits": 5,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 5,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 5,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 5,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 5,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 6,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 6,
+    "mode": "prefix",
+    "transmitted_bits": 6,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 6,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 6,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 6,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 6,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 7,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 7,
+    "mode": "prefix",
+    "transmitted_bits": 7,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 7,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 7,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 7,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 7,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": false
+  },
+  {
+    "task": "parity",
+    "budget_bits": 8,
+    "mode": "none",
+    "transmitted_bits": 0,
+    "correct": 128,
+    "total": 256,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 8,
+    "mode": "prefix",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 8,
+    "mode": "task_aware",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 8,
+    "mode": "stale",
+    "transmitted_bits": 1,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 8,
+    "mode": "shuffled",
+    "transmitted_bits": 1,
+    "correct": 32768,
+    "total": 65536,
+    "accuracy": 0.5,
+    "feasible": true
+  },
+  {
+    "task": "parity",
+    "budget_bits": 8,
+    "mode": "reference",
+    "transmitted_bits": 8,
+    "correct": 256,
+    "total": 256,
+    "accuracy": 1,
+    "feasible": true
+  }
+]
